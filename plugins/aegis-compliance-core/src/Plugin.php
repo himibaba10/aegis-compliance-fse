@@ -21,6 +21,8 @@ use AegisCompliance\Core\PostTypes\ComplianceService;
 use AegisCompliance\Core\Taxonomies\Sector;
 use AegisCompliance\Core\Taxonomies\RegulationStandard;
 
+use AegisCompliance\Core\Meta\ServiceMeta;
+
 final class Plugin
 {
     private static ?self $instance = null;
@@ -61,6 +63,7 @@ final class Plugin
             new Accreditation(),
             new Sector(),
             new RegulationStandard(),
+            new ServiceMeta(),
         ];
     }
 
