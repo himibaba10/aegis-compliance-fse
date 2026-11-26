@@ -1,0 +1,15 @@
+*
+!.gitignore
+!README.md
+!plugins/
+!plugins/aegis-compliance-core/
+!plugins/aegis-compliance-core/**
+plugins/aegis-compliance-core/vendor/
+!themes/
+!themes/aegis-compliance-fse/
+!themes/aegis-compliance-fse/**
+!.editorconfig
+
+
+.DS_Store
+Thumbs.db
