@@ -18,6 +18,9 @@ use AegisCompliance\Core\PostTypes\Accreditation;
 use AegisCompliance\Core\PostTypes\CaseStudy;
 use AegisCompliance\Core\PostTypes\ComplianceService;
 
+use AegisCompliance\Core\Taxonomies\Sector;
+use AegisCompliance\Core\Taxonomies\RegulationStandard;
+
 final class Plugin
 {
     private static ?self $instance = null;
@@ -56,6 +59,8 @@ final class Plugin
             new ComplianceService(),
             new CaseStudy(),
             new Accreditation(),
+            new Sector(),
+            new RegulationStandard(),
         ];
     }
 
@@ -70,6 +75,8 @@ final class Plugin
     {
         (new ComplianceService())->register_post_type();
         (new CaseStudy())->register_post_type();
+        (new Sector())->register_taxonomy();
+        (new RegulationStandard())->register_taxonomy();
 
         flush_rewrite_rules();
     }
