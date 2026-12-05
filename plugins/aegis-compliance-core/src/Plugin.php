@@ -13,6 +13,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
+use AegisCompliance\Core\Blocks\AccreditationBar;
 use AegisCompliance\Core\Contracts\Registrable;
 use AegisCompliance\Core\PostTypes\Accreditation;
 use AegisCompliance\Core\PostTypes\CaseStudy;
@@ -67,7 +68,8 @@ final class Plugin
             new Sector(),
             new RegulationStandard(),
             new ServiceMeta(),
-            new SurveyForm()
+            new SurveyForm(),
+            new AccreditationBar(),
         ];
     }
 

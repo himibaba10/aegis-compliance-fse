@@ -5,6 +5,7 @@
 !plugins/aegis-compliance-core/
 !plugins/aegis-compliance-core/**
 plugins/aegis-compliance-core/vendor/
+plugins/aegis-compliance-core/node_modules/
 !themes/
 !themes/aegis-compliance-fse/
 !themes/aegis-compliance-fse/**
