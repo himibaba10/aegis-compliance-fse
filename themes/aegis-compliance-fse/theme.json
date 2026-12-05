@@ -81,7 +81,7 @@
         {
           "slug": "sans",
           "name": "System Sans",
-          "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif"
+          "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, sans-serif"
         }
       ],
       "fontSizes": [
@@ -119,7 +119,7 @@
           }
         },
         {
-          "slug": "2xl",
+          "slug": "display",
           "name": "Display",
           "size": "2.75rem",
           "fluid": {
@@ -188,7 +188,7 @@
       },
       "h1": {
         "typography": {
-          "fontSize": "var(--wp--preset--font-size--2xl)"
+          "fontSize": "var(--wp--preset--font-size--display)"
         }
       },
       "h2": {
@@ -244,6 +244,14 @@
       }
     },
     "blocks": {
+      "core/template-part": {
+        "spacing": {
+          "margin": {
+            "top": "0",
+            "bottom": "0"
+          }
+        }
+      },
       "core/site-title": {
         "typography": {
           "fontSize": "var(--wp--preset--font-size--md)",
