@@ -1,6 +1,18 @@
 {
   "$schema": "https://schemas.wp.org/trunk/theme.json",
   "version": 3,
+  "templateParts": [
+    {
+      "name": "header",
+      "title": "Header",
+      "area": "header"
+    },
+    {
+      "name": "footer",
+      "title": "Footer",
+      "area": "footer"
+    }
+  ],
   "settings": {
     "appearanceTools": true,
     "useRootPaddingAwareAlignments": true,
@@ -50,7 +62,7 @@
           "name": "Clinical Surface"
         },
         {
-          "slug": "border",
+          "slug": "hairline",
           "color": "#E2E8F0",
           "name": "Hairline Border"
         },
