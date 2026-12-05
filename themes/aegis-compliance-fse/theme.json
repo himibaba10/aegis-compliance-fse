@@ -1,0 +1,251 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "useRootPaddingAwareAlignments": true,
+    "layout": {
+      "contentSize": "800px",
+      "wideSize": "1200px"
+    },
+    "color": {
+      "custom": false,
+      "customGradient": false,
+      "defaultPalette": false,
+      "defaultGradients": false,
+      "palette": [
+        {
+          "slug": "navy",
+          "color": "#0B1F3A",
+          "name": "Clinical Navy"
+        },
+        {
+          "slug": "navy-dark",
+          "color": "#08162B",
+          "name": "Deep Navy"
+        },
+        {
+          "slug": "teal",
+          "color": "#0D9488",
+          "name": "Safety Teal"
+        },
+        {
+          "slug": "teal-dark",
+          "color": "#0F766E",
+          "name": "Deep Teal"
+        },
+        {
+          "slug": "teal-light",
+          "color": "#CCFBF1",
+          "name": "Teal Tint"
+        },
+        {
+          "slug": "slate",
+          "color": "#475569",
+          "name": "Slate Muted"
+        },
+        {
+          "slug": "surface",
+          "color": "#F8FAFC",
+          "name": "Clinical Surface"
+        },
+        {
+          "slug": "border",
+          "color": "#E2E8F0",
+          "name": "Hairline Border"
+        },
+        {
+          "slug": "base",
+          "color": "#FFFFFF",
+          "name": "Pure White"
+        }
+      ]
+    },
+    "typography": {
+      "fluid": true,
+      "customFontSize": false,
+      "dropCap": false,
+      "fontFamilies": [
+        {
+          "slug": "sans",
+          "name": "System Sans",
+          "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif"
+        }
+      ],
+      "fontSizes": [
+        {
+          "slug": "xs",
+          "name": "Extra Small",
+          "size": "0.75rem"
+        },
+        {
+          "slug": "sm",
+          "name": "Small",
+          "size": "0.875rem"
+        },
+        {
+          "slug": "md",
+          "name": "Base",
+          "size": "1rem"
+        },
+        {
+          "slug": "lg",
+          "name": "Large",
+          "size": "1.25rem",
+          "fluid": {
+            "min": "1.125rem",
+            "max": "1.25rem"
+          }
+        },
+        {
+          "slug": "xl",
+          "name": "Extra Large",
+          "size": "2rem",
+          "fluid": {
+            "min": "1.5rem",
+            "max": "2rem"
+          }
+        },
+        {
+          "slug": "2xl",
+          "name": "Display",
+          "size": "2.75rem",
+          "fluid": {
+            "min": "2rem",
+            "max": "2.75rem"
+          }
+        }
+      ]
+    },
+    "spacing": {
+      "defaultSpacingSizes": false,
+      "units": ["px", "rem", "%", "vw"],
+      "spacingSizes": [
+        { "slug": "20", "size": "0.5rem", "name": "XS (8px)" },
+        { "slug": "30", "size": "1rem", "name": "SM (16px)" },
+        { "slug": "40", "size": "1.5rem", "name": "MD (24px)" },
+        { "slug": "50", "size": "2.5rem", "name": "LG (40px)" },
+        { "slug": "60", "size": "4rem", "name": "XL (64px)" },
+        { "slug": "70", "size": "5.5rem", "name": "2XL (88px)" }
+      ]
+    },
+    "custom": {
+      "radius": {
+        "sm": "6px",
+        "md": "8px",
+        "lg": "14px",
+        "pill": "9999px"
+      },
+      "shadow": {
+        "card": "0 1px 3px rgba(11, 31, 58, 0.06)",
+        "elevated": "0 16px 36px rgba(11, 31, 58, 0.12)"
+      },
+      "button": {
+        "paddingY": "0.75rem",
+        "paddingX": "1.35rem"
+      }
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--base)",
+      "text": "var(--wp--preset--color--navy)"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--sans)",
+      "fontSize": "var(--wp--preset--font-size--md)",
+      "lineHeight": "1.6"
+    },
+    "spacing": {
+      "padding": {
+        "left": "var(--wp--preset--spacing--40)",
+        "right": "var(--wp--preset--spacing--40)"
+      },
+      "blockGap": "var(--wp--preset--spacing--30)"
+    },
+    "elements": {
+      "heading": {
+        "color": {
+          "text": "var(--wp--preset--color--navy)"
+        },
+        "typography": {
+          "fontWeight": "700",
+          "lineHeight": "1.2",
+          "letterSpacing": "-0.02em"
+        }
+      },
+      "h1": {
+        "typography": {
+          "fontSize": "var(--wp--preset--font-size--2xl)"
+        }
+      },
+      "h2": {
+        "typography": {
+          "fontSize": "var(--wp--preset--font-size--xl)"
+        }
+      },
+      "h3": {
+        "typography": {
+          "fontSize": "var(--wp--preset--font-size--lg)"
+        }
+      },
+      "link": {
+        "color": {
+          "text": "var(--wp--preset--color--teal-dark)"
+        },
+        "typography": {
+          "textDecoration": "none"
+        },
+        ":hover": {
+          "color": {
+            "text": "var(--wp--preset--color--navy)"
+          }
+        }
+      },
+      "button": {
+        "color": {
+          "background": "var(--wp--preset--color--navy)",
+          "text": "var(--wp--preset--color--base)"
+        },
+        "border": {
+          "radius": "var(--wp--custom--radius--md)"
+        },
+        "typography": {
+          "fontSize": "var(--wp--preset--font-size--sm)",
+          "fontWeight": "600",
+          "lineHeight": "1.2"
+        },
+        "spacing": {
+          "padding": {
+            "top": "var(--wp--custom--button--padding-y)",
+            "right": "var(--wp--custom--button--padding-x)",
+            "bottom": "var(--wp--custom--button--padding-y)",
+            "left": "var(--wp--custom--button--padding-x)"
+          }
+        },
+        ":hover": {
+          "color": {
+            "background": "var(--wp--preset--color--teal)",
+            "text": "var(--wp--preset--color--base)"
+          }
+        }
+      }
+    },
+    "blocks": {
+      "core/site-title": {
+        "typography": {
+          "fontSize": "var(--wp--preset--font-size--md)",
+          "fontWeight": "700",
+          "letterSpacing": "-0.01em"
+        },
+        "elements": {
+          "link": {
+            "color": {
+              "text": "var(--wp--preset--color--navy)"
+            }
+          }
+        }
+      }
+    }
+  }
+}
