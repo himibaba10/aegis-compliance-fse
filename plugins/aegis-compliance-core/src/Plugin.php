@@ -23,6 +23,9 @@ use AegisCompliance\Core\Taxonomies\RegulationStandard;
 
 use AegisCompliance\Core\Meta\ServiceMeta;
 
+use AegisCompliance\Core\Forms\SurveyForm;
+
+
 final class Plugin
 {
     private static ?self $instance = null;
@@ -64,6 +67,7 @@ final class Plugin
             new Sector(),
             new RegulationStandard(),
             new ServiceMeta(),
+            new SurveyForm()
         ];
     }
 
