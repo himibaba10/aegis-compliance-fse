@@ -266,6 +266,23 @@
             }
           }
         }
+      },
+      "core/post-title": {
+        "typography": {
+          "fontWeight": "700"
+        },
+        "elements": {
+          "link": {
+            "color": {
+              "text": "var(--wp--preset--color--navy)"
+            },
+            ":hover": {
+              "color": {
+                "text": "var(--wp--preset--color--teal-dark)"
+              }
+            }
+          }
+        }
       }
     }
   }

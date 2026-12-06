@@ -26,7 +26,7 @@ final class AccreditationBar implements Registrable
     {
         $block_dir = AEGIS_CORE_PATH . 'build/blocks/accreditation-bar';
 
-        if (file_exists($block_dir . '/block.json')) {
+        if (file_exists("$block_dir/block.json")) {
             register_block_type($block_dir);
         }
     }

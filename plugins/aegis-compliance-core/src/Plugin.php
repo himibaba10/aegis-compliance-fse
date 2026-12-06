@@ -23,6 +23,7 @@ use AegisCompliance\Core\Taxonomies\Sector;
 use AegisCompliance\Core\Taxonomies\RegulationStandard;
 
 use AegisCompliance\Core\Meta\ServiceMeta;
+use AegisCompliance\Core\Meta\BlockBindings;
 
 use AegisCompliance\Core\Forms\SurveyForm;
 
@@ -70,6 +71,7 @@ final class Plugin
             new ServiceMeta(),
             new SurveyForm(),
             new AccreditationBar(),
+            new BlockBindings()
         ];
     }
 
