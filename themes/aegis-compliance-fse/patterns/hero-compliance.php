@@ -19,31 +19,24 @@ $aegis_sectors = get_terms([
     'number' => 6,
 ]);
 ?>
-<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"},"margin":{"top":"0","bottom":"0"}},"border":{"bottom":{"color":"var:preset|color|hairline","width":"1px"}}},"backgroundColor":"surface","layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull has-surface-background-color has-background"
-    style="border-bottom-color:var(--wp--preset--color--hairline);border-bottom-width:1px;margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)">
+<!-- wp:group {"align":"full","className":"is-style-section-surface","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull is-style-section-surface">
     <!-- wp:columns {"align":"wide","verticalAlignment":"center","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|50","left":"var:preset|spacing|60"}}}} -->
     <div class="wp-block-columns alignwide are-vertically-aligned-center">
         <!-- wp:column {"verticalAlignment":"center","width":"50%"} -->
         <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:50%">
             <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"flex","flexWrap":"wrap"}} -->
             <div class="wp-block-group">
-                <!-- wp:paragraph {"style":{"typography":{"fontWeight":"600"},"spacing":{"padding":{"top":"0.3rem","bottom":"0.3rem","left":"0.65rem","right":"0.65rem"}},"border":{"radius":"var(--wp--custom--radius--sm)"}},"backgroundColor":"teal-light","textColor":"teal-dark","fontSize":"xs"} -->
-                <p class="has-teal-dark-color has-teal-light-background-color has-text-color has-background has-xs-font-size"
-                    style="border-radius:var(--wp--custom--radius--sm);padding-top:0.3rem;padding-right:0.65rem;padding-bottom:0.3rem;padding-left:0.65rem;font-weight:600">
-                    <?php echo esc_html__('LCA Registered', 'aegis-compliance-fse'); ?></p>
+                <!-- wp:paragraph {"className":"is-style-badge-teal"} -->
+                <p class="is-style-badge-teal"><?php echo esc_html__('LCA Registered', 'aegis-compliance-fse'); ?></p>
                 <!-- /wp:paragraph -->
 
-                <!-- wp:paragraph {"style":{"typography":{"fontWeight":"600"},"spacing":{"padding":{"top":"0.3rem","bottom":"0.3rem","left":"0.65rem","right":"0.65rem"}},"border":{"radius":"var(--wp--custom--radius--sm)"}},"backgroundColor":"hairline","textColor":"navy","fontSize":"xs"} -->
-                <p class="has-navy-color has-hairline-background-color has-text-color has-background has-xs-font-size"
-                    style="border-radius:var(--wp--custom--radius--sm);padding-top:0.3rem;padding-right:0.65rem;padding-bottom:0.3rem;padding-left:0.65rem;font-weight:600">
-                    <?php echo esc_html__('ISO 9001:2015', 'aegis-compliance-fse'); ?></p>
+                <!-- wp:paragraph {"className":"is-style-badge-neutral"} -->
+                <p class="is-style-badge-neutral"><?php echo esc_html__('ISO 9001:2015', 'aegis-compliance-fse'); ?></p>
                 <!-- /wp:paragraph -->
 
-                <!-- wp:paragraph {"style":{"typography":{"fontWeight":"600"},"spacing":{"padding":{"top":"0.3rem","bottom":"0.3rem","left":"0.65rem","right":"0.65rem"}},"border":{"radius":"var(--wp--custom--radius--sm)"}},"backgroundColor":"hairline","textColor":"navy","fontSize":"xs"} -->
-                <p class="has-navy-color has-hairline-background-color has-text-color has-background has-xs-font-size"
-                    style="border-radius:var(--wp--custom--radius--sm);padding-top:0.3rem;padding-right:0.65rem;padding-bottom:0.3rem;padding-left:0.65rem;font-weight:600">
-                    <?php echo esc_html__('SafeContractor', 'aegis-compliance-fse'); ?></p>
+                <!-- wp:paragraph {"className":"is-style-badge-neutral"} -->
+                <p class="is-style-badge-neutral"><?php echo esc_html__('SafeContractor', 'aegis-compliance-fse'); ?></p>
                 <!-- /wp:paragraph -->
             </div>
             <!-- /wp:group -->
@@ -68,8 +61,8 @@ $aegis_sectors = get_terms([
                 </div>
                 <!-- /wp:button -->
 
-                <!-- wp:button {"backgroundColor":"base","textColor":"navy","style":{"border":{"width":"1px","color":"var:preset|color|hairline"}}} -->
-                <div class="wp-block-button"><a class="wp-block-button__link has-navy-color has-base-background-color has-text-color has-background has-border-color wp-element-button" href="/case-studies/" style="border-color:var(--wp--preset--color--hairline);border-width:1px"><?php echo esc_html__('Browse Case Studies', 'aegis-compliance-fse'); ?></a></div>
+                <!-- wp:button {"className":"is-style-secondary-outline"} -->
+                <div class="wp-block-button is-style-secondary-outline"><a class="wp-block-button__link wp-element-button" href="/case-studies/"><?php echo esc_html__('Browse Case Studies', 'aegis-compliance-fse'); ?></a></div>
                 <!-- /wp:button -->
             </div>
             <!-- /wp:buttons -->
@@ -77,10 +70,8 @@ $aegis_sectors = get_terms([
             <?php if (!is_wp_error($aegis_sectors) && !empty($aegis_sectors)): ?>
                 <!-- wp:group {"style":{"spacing":{"margin":{"top":"var:preset|spacing|40"},"blockGap":"var:preset|spacing|20"}},"layout":{"type":"constrained"}} -->
                 <div class="wp-block-group" style="margin-top:var(--wp--preset--spacing--40)">
-                    <!-- wp:paragraph {"style":{"typography":{"fontWeight":"600","textTransform":"uppercase","letterSpacing":"0.05em"}},"textColor":"slate","fontSize":"xs"} -->
-                    <p class="has-slate-color has-text-color has-xs-font-size"
-                        style="font-weight:600;letter-spacing:0.05em;text-transform:uppercase">
-                        <?php echo esc_html__('Filter Services by Sector:', 'aegis-compliance-fse'); ?></p>
+                    <!-- wp:paragraph {"className":"is-style-eyebrow","textColor":"slate"} -->
+                    <p class="is-style-eyebrow has-slate-color has-text-color"><?php echo esc_html__('Filter Services by Sector:', 'aegis-compliance-fse'); ?></p>
                     <!-- /wp:paragraph -->
 
                     <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"flex","flexWrap":"wrap"}} -->
@@ -105,8 +96,8 @@ $aegis_sectors = get_terms([
 
         <!-- wp:column {"verticalAlignment":"center","width":"50%"} -->
         <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:50%">
-            <!-- wp:group {"className":"aegis-card-frame","style":{"spacing":{"padding":{"top":"0","bottom":"0","left":"0","right":"0"},"blockGap":"0"},"border":{"radius":"var(--wp--custom--radius--lg)","width":"1px","color":"var:preset|color|hairline"},"shadow":"var(--wp--custom--shadow--elevated)"},"backgroundColor":"base","layout":{"type":"constrained"}} -->
-            <div class="wp-block-group aegis-card-frame has-border-color has-base-background-color has-background" style="border-color:var(--wp--preset--color--hairline);border-width:1px;border-radius:var(--wp--custom--radius--lg);padding-top:0;padding-right:0;padding-bottom:0;padding-left:0;box-shadow:var(--wp--custom--shadow--elevated)">
+            <!-- wp:group {"className":"is-style-card-elevated","layout":{"type":"constrained"}} -->
+            <div class="wp-block-group is-style-card-elevated">
                 <!-- wp:image {"width":"100%","height":"340px","scale":"cover","sizeSlug":"full","linkDestination":"none"} -->
                 <figure class="wp-block-image size-full is-resized"><img src="<?php echo esc_url($aegis_hero_img); ?>" alt="<?php echo esc_attr__('UK water hygiene compliance engineer inspecting stainless steel commercial plant room', 'aegis-compliance-fse'); ?>" style="object-fit:cover;width:100%;height:340px"/></figure>
                 <!-- /wp:image -->

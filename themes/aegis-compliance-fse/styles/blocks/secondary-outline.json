@@ -1,0 +1,31 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Secondary Outline",
+  "slug": "secondary-outline",
+  "blockTypes": ["core/button"],
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--base)",
+      "text": "var(--wp--preset--color--navy)"
+    },
+    "border": {
+      "color": "var(--wp--preset--color--hairline)",
+      "width": "1px",
+      "style": "solid"
+    },
+    "elements": {
+      "link": {
+        "color": {
+          "text": "var(--wp--preset--color--navy)"
+        }
+      }
+    },
+    ":hover": {
+      "color": {
+        "background": "var(--wp--preset--color--surface)",
+        "text": "var(--wp--preset--color--navy)"
+      }
+    }
+  }
+}
