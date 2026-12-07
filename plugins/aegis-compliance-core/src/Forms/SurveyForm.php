@@ -58,43 +58,41 @@ final class SurveyForm implements Registrable
                     <input type="text" id="aegis_website" name="aegis_website" value="" tabindex="-1" autocomplete="off">
                 </div>
 
-                <p>
-                    <label for="aegis_name"><?php echo esc_html__('Full Name *', 'aegis-compliance-core'); ?></label>
-                    <input type="text" id="aegis_name" name="aegis_name" required>
-                </p>
+                <div class="aegis-form-grid">
+                    <div class="aegis-field">
+                        <label for="aegis_name"><?php echo esc_html__('Full Name *', 'aegis-compliance-core'); ?></label>
+                        <input type="text" id="aegis_name" name="aegis_name" required>
+                    </div>
 
-                <p>
-                    <label for="aegis_email"><?php echo esc_html__('Work Email *', 'aegis-compliance-core'); ?></label>
-                    <input type="email" id="aegis_email" name="aegis_email" required>
-                </p>
+                    <div class="aegis-field">
+                        <label for="aegis_email"><?php echo esc_html__('Work Email *', 'aegis-compliance-core'); ?></label>
+                        <input type="email" id="aegis_email" name="aegis_email" required>
+                    </div>
 
-                <p>
-                    <label
-                        for="aegis_organisation"><?php echo esc_html__('Organisation / Trust *', 'aegis-compliance-core'); ?></label>
-                    <input type="text" id="aegis_organisation" name="aegis_organisation" required>
-                </p>
+                    <div class="aegis-field">
+                        <label for="aegis_organisation"><?php echo esc_html__('Organisation / Trust *', 'aegis-compliance-core'); ?></label>
+                        <input type="text" id="aegis_organisation" name="aegis_organisation" required>
+                    </div>
 
-                <p>
-                    <label for="aegis_site_count"><?php echo esc_html__('Number of Sites', 'aegis-compliance-core'); ?></label>
-                    <input type="number" id="aegis_site_count" name="aegis_site_count" min="1" value="1">
-                </p>
+                    <div class="aegis-field">
+                        <label for="aegis_site_count"><?php echo esc_html__('Number of Sites', 'aegis-compliance-core'); ?></label>
+                        <input type="number" id="aegis_site_count" name="aegis_site_count" min="1" value="1">
+                    </div>
 
-                <p>
-                    <label
-                        for="aegis_notes"><?php echo esc_html__('Compliance Scope / Notes', 'aegis-compliance-core'); ?></label>
-                    <textarea id="aegis_notes" name="aegis_notes" rows="4"></textarea>
-                </p>
+                    <div class="aegis-field aegis-field--full">
+                        <label for="aegis_notes"><?php echo esc_html__('Compliance Scope / Notes', 'aegis-compliance-core'); ?></label>
+                        <textarea id="aegis_notes" name="aegis_notes" rows="4"></textarea>
+                    </div>
 
-                <p>
-                    <button type="submit" class="wp-element-button">
-                        <?php echo esc_html__('Request Site Survey', 'aegis-compliance-core'); ?>
-                    </button>
-                </p>
+                    <div class="aegis-field aegis-field--full">
+                        <button type="submit" class="wp-element-button"><?php echo esc_html__('Request Site Survey', 'aegis-compliance-core'); ?></button>
+                    </div>
+                </div>
             </form>
         </div>
         <?php
 
-        return (string) ob_get_clean();
+        return trim((string) preg_replace('/>\s+</', '><', (string) ob_get_clean()));
     }
 
     public function handle_submission(): void
