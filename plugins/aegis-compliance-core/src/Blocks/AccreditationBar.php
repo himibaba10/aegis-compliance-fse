@@ -24,10 +24,14 @@ final class AccreditationBar implements Registrable
 
     public function register_block(): void
     {
-        $block_dir = AEGIS_CORE_PATH . 'build/blocks/accreditation-bar';
+        $block_files = glob(AEGIS_CORE_PATH . 'build/blocks/*/block.json');
 
-        if (file_exists("$block_dir/block.json")) {
-            register_block_type($block_dir);
+        if (!is_array($block_files)) {
+            return;
+        }
+
+        foreach ($block_files as $block_json) {
+            register_block_type(\dirname($block_json));
         }
     }
 }

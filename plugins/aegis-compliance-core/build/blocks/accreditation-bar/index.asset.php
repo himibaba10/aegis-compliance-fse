@@ -5,5 +5,5 @@
 		'wp-blocks',
 		'wp-server-side-render'
 	),
-	'version' => '747354c127803cabcc10'
+	'version' => 'f3ca770ac659baf7d960'
 );

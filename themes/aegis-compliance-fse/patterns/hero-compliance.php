@@ -13,11 +13,6 @@ if (!\defined('ABSPATH')) {
 }
 
 $aegis_hero_img = get_theme_file_uri('assets/images/hero-engineer.jpg');
-$aegis_sectors = get_terms([
-    'taxonomy' => 'sector',
-    'hide_empty' => false,
-    'number' => 6,
-]);
 ?>
 <!-- wp:group {"align":"full","className":"is-style-section-surface","layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignfull is-style-section-surface">
@@ -67,30 +62,15 @@ $aegis_sectors = get_terms([
             </div>
             <!-- /wp:buttons -->
 
-            <?php if (!is_wp_error($aegis_sectors) && !empty($aegis_sectors)): ?>
-                <!-- wp:group {"style":{"spacing":{"margin":{"top":"var:preset|spacing|40"},"blockGap":"var:preset|spacing|20"}},"layout":{"type":"constrained"}} -->
-                <div class="wp-block-group" style="margin-top:var(--wp--preset--spacing--40)">
-                    <!-- wp:paragraph {"className":"is-style-eyebrow","textColor":"slate"} -->
-                    <p class="is-style-eyebrow has-slate-color has-text-color"><?php echo esc_html__('Filter Services by Sector:', 'aegis-compliance-fse'); ?></p>
-                    <!-- /wp:paragraph -->
+            <!-- wp:group {"style":{"spacing":{"margin":{"top":"var:preset|spacing|40"},"blockGap":"var:preset|spacing|20"}},"layout":{"type":"constrained"}} -->
+            <div class="wp-block-group" style="margin-top:var(--wp--preset--spacing--40)">
+                <!-- wp:paragraph {"className":"is-style-eyebrow","textColor":"slate"} -->
+                <p class="is-style-eyebrow has-slate-color has-text-color"><?php echo esc_html__('Filter Services by Sector:', 'aegis-compliance-fse'); ?></p>
+                <!-- /wp:paragraph -->
 
-                    <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"flex","flexWrap":"wrap"}} -->
-                    <div class="wp-block-group">
-                        <?php foreach ($aegis_sectors as $aegis_term):
-                            $aegis_term_link = get_term_link($aegis_term);
-                            if (is_wp_error($aegis_term_link)) {
-                                continue;
-                            }
-                            ?>
-                            <!-- wp:paragraph {"style":{"typography":{"fontWeight":"500"},"spacing":{"padding":{"top":"0.35rem","bottom":"0.35rem","left":"0.85rem","right":"0.85rem"}},"border":{"radius":"var(--wp--custom--radius--pill)","width":"1px","color":"var:preset|color|hairline"},"elements":{"link":{"color":{"text":"var:preset|color|navy"}}}},"backgroundColor":"base","textColor":"navy","fontSize":"xs"} -->
-                            <p class="has-border-color has-navy-color has-base-background-color has-text-color has-background has-link-color has-xs-font-size" style="border-color:var(--wp--preset--color--hairline);border-width:1px;border-radius:var(--wp--custom--radius--pill);padding-top:0.35rem;padding-right:0.85rem;padding-bottom:0.35rem;padding-left:0.85rem;font-weight:500"><a href="<?php echo esc_url($aegis_term_link); ?>"><?php echo esc_html($aegis_term->name); ?></a></p>
-                            <!-- /wp:paragraph -->
-                        <?php endforeach; ?>
-                    </div>
-                    <!-- /wp:group -->
-                </div>
-                <!-- /wp:group -->
-            <?php endif; ?>
+                <!-- wp:aegis/sector-pills /-->
+            </div>
+            <!-- /wp:group -->
         </div>
         <!-- /wp:column -->
 
