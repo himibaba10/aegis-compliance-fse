@@ -18,8 +18,8 @@ if (!\defined('ABSPATH')) {
     <div class="wp-block-columns alignwide">
         <!-- wp:column {"width":"42%"} -->
         <div class="wp-block-column" style="flex-basis:42%">
-            <!-- wp:paragraph {"style":{"typography":{"fontWeight":"600","textTransform":"uppercase","letterSpacing":"0.05em"}},"textColor":"teal","fontSize":"xs"} -->
-            <p class="has-teal-color has-text-color has-xs-font-size" style="font-weight:600;letter-spacing:0.05em;text-transform:uppercase"><?php echo esc_html__('Book a Statutory Assessment', 'aegis-compliance-fse'); ?></p>
+            <!-- wp:paragraph {"className":"is-style-eyebrow"} -->
+            <p class="is-style-eyebrow"><?php echo esc_html__('Book a Statutory Assessment', 'aegis-compliance-fse'); ?></p>
             <!-- /wp:paragraph -->
 
             <!-- wp:heading {"level":2,"fontSize":"xl"} -->
@@ -50,8 +50,8 @@ if (!\defined('ABSPATH')) {
 
         <!-- wp:column {"width":"58%"} -->
         <div class="wp-block-column" style="flex-basis:58%">
-            <!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50","left":"var:preset|spacing|50","right":"var:preset|spacing|50"},"blockGap":"var:preset|spacing|30"},"border":{"radius":"var(--wp--custom--radius--lg)","width":"1px","color":"var:preset|color|hairline"},"shadow":"var(--wp--custom--shadow--card)"},"backgroundColor":"surface","layout":{"type":"constrained"}} -->
-            <div class="wp-block-group has-border-color has-surface-background-color has-background" style="border-color:var(--wp--preset--color--hairline);border-width:1px;border-radius:var(--wp--custom--radius--lg);padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--50);box-shadow:var(--wp--custom--shadow--card)">
+            <!-- wp:group {"className":"is-style-card-surface","layout":{"type":"constrained"}} -->
+            <div class="wp-block-group is-style-card-surface">
                 <!-- wp:heading {"level":3,"fontSize":"lg"} -->
                 <h3 class="wp-block-heading has-lg-font-size"><?php echo esc_html__('Site Survey Enquiry', 'aegis-compliance-fse'); ?></h3>
                 <!-- /wp:heading -->

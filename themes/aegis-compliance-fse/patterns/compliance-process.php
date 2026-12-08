@@ -12,12 +12,12 @@ if (!\defined('ABSPATH')) {
     exit;
 }
 ?>
-<!-- wp:group {"align":"full","anchor":"process","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"},"margin":{"top":"0","bottom":"0"}}},"backgroundColor":"navy","textColor":"base","layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull has-base-color has-navy-background-color has-text-color has-background" id="process" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)">
+<!-- wp:group {"align":"full","anchor":"process","className":"is-style-section-navy","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull is-style-section-navy" id="process">
     <!-- wp:group {"align":"wide","style":{"spacing":{"margin":{"bottom":"var:preset|spacing|50"},"blockGap":"var:preset|spacing|20"}},"layout":{"type":"constrained","contentSize":"820px","justifyContent":"left"}} -->
     <div class="wp-block-group alignwide" style="margin-bottom:var(--wp--preset--spacing--50)">
-        <!-- wp:paragraph {"style":{"typography":{"fontWeight":"600","textTransform":"uppercase","letterSpacing":"0.05em"}},"textColor":"teal-light","fontSize":"xs"} -->
-        <p class="has-teal-light-color has-text-color has-xs-font-size" style="font-weight:600;letter-spacing:0.05em;text-transform:uppercase"><?php echo esc_html__('How We Deliver Zero-Gap Compliance', 'aegis-compliance-fse'); ?></p>
+        <!-- wp:paragraph {"className":"is-style-eyebrow","textColor":"teal-light"} -->
+        <p class="is-style-eyebrow has-teal-light-color has-text-color"><?php echo esc_html__('How We Deliver Zero-Gap Compliance', 'aegis-compliance-fse'); ?></p>
         <!-- /wp:paragraph -->
 
         <!-- wp:heading {"level":2,"textColor":"base","fontSize":"xl"} -->

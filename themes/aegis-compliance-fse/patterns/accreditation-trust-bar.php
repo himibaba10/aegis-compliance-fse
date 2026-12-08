@@ -16,8 +16,8 @@ if (!\defined('ABSPATH')) {
 <div class="wp-block-group alignfull has-base-background-color has-background" style="border-bottom-color:var(--wp--preset--color--hairline);border-bottom-width:1px;margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40)">
     <!-- wp:group {"align":"wide","style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex","justifyContent":"space-between","flexWrap":"wrap","verticalAlignment":"center"}} -->
     <div class="wp-block-group alignwide">
-        <!-- wp:paragraph {"style":{"typography":{"fontWeight":"600","textTransform":"uppercase","letterSpacing":"0.05em"}},"textColor":"slate","fontSize":"xs"} -->
-        <p class="has-slate-color has-text-color has-xs-font-size" style="font-weight:600;letter-spacing:0.05em;text-transform:uppercase"><?php echo esc_html__('Accreditations & Statutory Alignment', 'aegis-compliance-fse'); ?></p>
+        <!-- wp:paragraph {"className":"is-style-eyebrow","textColor":"slate"} -->
+        <p class="is-style-eyebrow has-slate-color has-text-color"><?php echo esc_html__('Accreditations & Statutory Alignment', 'aegis-compliance-fse'); ?></p>
         <!-- /wp:paragraph -->
 
         <!-- wp:aegis/accreditation-bar /-->
