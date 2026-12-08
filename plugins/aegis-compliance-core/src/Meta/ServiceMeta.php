@@ -26,6 +26,33 @@ final class ServiceMeta implements Registrable
     public function register(): void
     {
         add_action('init', [$this, 'register_meta']);
+        add_action('enqueue_block_editor_assets', [$this, 'enqueue_editor_panel']);
+    }
+
+    public function enqueue_editor_panel(): void
+    {
+        $screen = get_current_screen();
+
+        if (!$screen || ComplianceService::POST_TYPE !== $screen->post_type) {
+            return;
+        }
+
+        $asset_file = AEGIS_CORE_PATH . 'build/editor/service-meta-panel.asset.php';
+
+        if (!file_exists($asset_file)) {
+            return;
+        }
+
+        /** @var array{dependencies: list<string>, version: string} $asset */
+        $asset = require $asset_file;
+
+        wp_enqueue_script(
+            'aegis-service-meta-panel',
+            AEGIS_CORE_URL . 'build/editor/service-meta-panel.js',
+            $asset['dependencies'],
+            $asset['version'],
+            true
+        );
     }
 
     public function register_meta(): void
