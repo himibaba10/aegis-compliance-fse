@@ -1,0 +1,64 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","style":{"spacing":{"margin":{"top":"0","bottom":"0"},"blockGap":"0"}},"layout":{"type":"default"}} -->
+<main class="wp-block-group" style="margin-top:0;margin-bottom:0">
+    <!-- wp:group {"align":"full","className":"is-style-section-surface","layout":{"type":"constrained"}} -->
+    <div class="wp-block-group alignfull is-style-section-surface">
+        <!-- wp:group {"align":"wide","style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"constrained","contentSize":"760px","justifyContent":"left"}} -->
+        <div class="wp-block-group alignwide">
+            <!-- wp:paragraph {"className":"is-style-eyebrow"} -->
+            <p class="is-style-eyebrow">Compliance Classification</p>
+            <!-- /wp:paragraph -->
+
+            <!-- wp:query-title {"type":"archive","level":1,"fontSize":"display"} /-->
+
+            <!-- wp:term-description {"textColor":"slate","fontSize":"md"} /-->
+        </div>
+        <!-- /wp:group -->
+    </div>
+    <!-- /wp:group -->
+
+    <!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"},"margin":{"top":"0","bottom":"0"}},"border":{"bottom":{"color":"var:preset|color|hairline","width":"1px"}}},"backgroundColor":"base","layout":{"type":"constrained"}} -->
+    <div class="wp-block-group alignfull has-base-background-color has-background" style="border-bottom-color:var(--wp--preset--color--hairline);border-bottom-width:1px;margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)">
+        <!-- wp:query {"queryId":30,"query":{"perPage":12,"pages":0,"offset":0,"inherit":true},"align":"wide"} -->
+        <div class="wp-block-query alignwide">
+            <!-- wp:post-template {"style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"grid","columnCount":2}} -->
+                <!-- wp:group {"className":"is-style-card-surface","layout":{"type":"constrained"}} -->
+                <div class="wp-block-group is-style-card-surface">
+                    <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"flex","flexWrap":"wrap","verticalAlignment":"center"}} -->
+                    <div class="wp-block-group">
+                        <!-- wp:post-terms {"term":"sector","separator":" ","className":"aegis-term-pills aegis-term-pills--navy","fontSize":"xs"} /-->
+                        <!-- wp:post-terms {"term":"regulation_standard","separator":" ","className":"aegis-term-pills","fontSize":"xs"} /-->
+                    </div>
+                    <!-- /wp:group -->
+
+                    <!-- wp:post-title {"level":2,"isLink":true,"fontSize":"lg"} /-->
+
+                    <!-- wp:post-excerpt {"showMoreOnNewLine":false,"excerptLength":28,"textColor":"slate","fontSize":"sm"} /-->
+
+                    <!-- wp:read-more {"content":"View Details →","style":{"typography":{"fontWeight":"600"}},"textColor":"teal-dark","fontSize":"xs"} /-->
+                </div>
+                <!-- /wp:group -->
+            <!-- /wp:post-template -->
+
+            <!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"center"},"style":{"spacing":{"margin":{"top":"var:preset|spacing|50"}}}} -->
+                <!-- wp:query-pagination-previous /-->
+                <!-- wp:query-pagination-numbers /-->
+                <!-- wp:query-pagination-next /-->
+            <!-- /wp:query-pagination -->
+
+            <!-- wp:query-no-results -->
+                <!-- wp:paragraph {"textColor":"slate","fontSize":"md"} -->
+                <p class="has-slate-color has-text-color has-md-font-size">No compliance records are assigned to this classification yet.</p>
+                <!-- /wp:paragraph -->
+            <!-- /wp:query-no-results -->
+        </div>
+        <!-- /wp:query -->
+    </div>
+    <!-- /wp:group -->
+
+    <!-- wp:pattern {"slug":"aegis/risk-assessment-cta"} /-->
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->
