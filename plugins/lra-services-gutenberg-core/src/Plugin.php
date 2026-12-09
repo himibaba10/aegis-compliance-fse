@@ -30,6 +30,7 @@ use LraServices\Core\Meta\BlockBindings;
 use LraServices\Core\Forms\SurveyForm;
 
 use LraServices\Core\Settings\SiteOptions;
+use LraServices\Core\Settings\SiteOptionsPage;
 
 use LraServices\Core\Queries\ArchiveFilters;
 
@@ -78,6 +79,7 @@ final class Plugin
             new SurveyForm(),
             new AccreditationBar(),
             new SiteOptions(),
+            new SiteOptionsPage(),
             new BlockBindings(),
             new ArchiveFilters()
         ];
