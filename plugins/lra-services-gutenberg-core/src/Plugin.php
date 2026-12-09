@@ -29,6 +29,8 @@ use LraServices\Core\Meta\BlockBindings;
 
 use LraServices\Core\Forms\SurveyForm;
 
+use LraServices\Core\Settings\SiteOptions;
+
 use LraServices\Core\Queries\ArchiveFilters;
 
 
@@ -75,6 +77,7 @@ final class Plugin
             new ServiceMeta(),
             new SurveyForm(),
             new AccreditationBar(),
+            new SiteOptions(),
             new BlockBindings(),
             new ArchiveFilters()
         ];
