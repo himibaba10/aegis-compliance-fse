@@ -1,0 +1,16 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "lra/sector-pills",
+  "version": "1.0.0",
+  "title": "Sector Filter Pills",
+  "category": "widgets",
+  "icon": "tag",
+  "description": "Displays live Sector taxonomy links as interactive filter pills with zero frontend JavaScript.",
+  "supports": {
+    "html": false
+  },
+  "textdomain": "lra-services-gutenberg-core",
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}

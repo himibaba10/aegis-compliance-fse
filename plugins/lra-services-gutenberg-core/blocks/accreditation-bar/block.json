@@ -1,0 +1,16 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "lra/accreditation-bar",
+  "version": "1.0.0",
+  "title": "Accreditation Trust Bar",
+  "category": "widgets",
+  "icon": "awards",
+  "description": "Displays live Accreditations ordered by menu_order with zero frontend JavaScript.",
+  "supports": {
+    "html": false
+  },
+  "textdomain": "lra-services-gutenberg-core",
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}
