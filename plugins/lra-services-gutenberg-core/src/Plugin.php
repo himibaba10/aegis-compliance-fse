@@ -30,6 +30,7 @@ use LraServices\Core\Meta\BlockBindings;
 use LraServices\Core\Forms\SurveyForm;
 
 use LraServices\Core\Settings\SiteOptions;
+use LraServices\Core\Settings\SiteOptionsBinding;
 use LraServices\Core\Settings\SiteOptionsPage;
 
 use LraServices\Core\Queries\ArchiveFilters;
@@ -80,6 +81,7 @@ final class Plugin
             new AccreditationBar(),
             new SiteOptions(),
             new SiteOptionsPage(),
+            new SiteOptionsBinding(),
             new BlockBindings(),
             new ArchiveFilters()
         ];
