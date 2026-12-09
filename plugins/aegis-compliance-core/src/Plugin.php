@@ -9,12 +9,14 @@ declare(strict_types=1);
 
 namespace AegisCompliance\Core;
 
+
 if (!defined('ABSPATH')) {
     exit;
 }
 
 use AegisCompliance\Core\Blocks\AccreditationBar;
 use AegisCompliance\Core\Contracts\Registrable;
+
 use AegisCompliance\Core\PostTypes\Accreditation;
 use AegisCompliance\Core\PostTypes\CaseStudy;
 use AegisCompliance\Core\PostTypes\ComplianceService;
@@ -26,6 +28,8 @@ use AegisCompliance\Core\Meta\ServiceMeta;
 use AegisCompliance\Core\Meta\BlockBindings;
 
 use AegisCompliance\Core\Forms\SurveyForm;
+
+use AegisCompliance\Core\Queries\ArchiveFilters;
 
 
 final class Plugin
@@ -71,7 +75,8 @@ final class Plugin
             new ServiceMeta(),
             new SurveyForm(),
             new AccreditationBar(),
-            new BlockBindings()
+            new BlockBindings(),
+            new ArchiveFilters()
         ];
     }
 
