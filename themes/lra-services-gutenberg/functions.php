@@ -90,3 +90,74 @@ add_action(
         remove_action('admin_print_styles', 'print_emoji_styles');
     }
 );
+
+/**
+ * Hero photo: AVIF in three sizes, loaded with high priority.
+ *
+ * The pattern stores one URL (the 1280px file). Here we add a srcset so phones
+ * download the 768px file and big screens the 1920px one, and drop lazy-loading
+ * because this image is the first thing visitors see (it is the LCP element).
+ *
+ * @return array<string, string> width => URL
+ */
+function lra_hero_sources(): array
+{
+    return [
+        '768'  => get_theme_file_uri('assets/images/hero-768.avif'),
+        '1280' => get_theme_file_uri('assets/images/hero-1280.avif'),
+        '1920' => get_theme_file_uri('assets/images/hero-1920.avif'),
+    ];
+}
+
+function lra_hero_srcset(): string
+{
+    $parts = [];
+    foreach (lra_hero_sources() as $width => $url) {
+        $parts[] = esc_url($url) . ' ' . $width . 'w';
+    }
+
+    return implode(', ', $parts);
+}
+
+add_filter(
+    'render_block_core/cover',
+    static function (string $content): string {
+        if (!str_contains($content, 'lra-hero')) {
+            return $content;
+        }
+
+        $tags = new WP_HTML_Tag_Processor($content);
+
+        while ($tags->next_tag('img')) {
+            if (!$tags->has_class('wp-block-cover__image-background')) {
+                continue;
+            }
+
+            $tags->set_attribute('srcset', lra_hero_srcset());
+            $tags->set_attribute('sizes', '100vw');
+            $tags->set_attribute('fetchpriority', 'high');
+            $tags->set_attribute('decoding', 'async');
+            $tags->remove_attribute('loading');
+            $tags->set_attribute('width', '1280');
+            $tags->set_attribute('height', '853');
+            break;
+        }
+
+        return $tags->get_updated_html();
+    }
+);
+
+add_action(
+    'wp_head',
+    static function (): void {
+        if (!is_front_page()) {
+            return;
+        }
+
+        printf(
+            '<link rel="preload" as="image" type="image/avif" imagesrcset="%s" imagesizes="100vw" fetchpriority="high">' . "\n",
+            esc_attr(lra_hero_srcset())
+        );
+    },
+    2
+);
