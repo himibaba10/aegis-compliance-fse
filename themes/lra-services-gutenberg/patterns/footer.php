@@ -24,7 +24,7 @@ $lra_phone_icon = '<svg class="lra-icon" aria-hidden="true" width="18" height="1
 <div class="wp-block-group alignfull lra-footer" style="border-top-color:var(--wp--preset--color--aqua);border-top-width:3px;margin-top:0;margin-bottom:0;padding-top:0;padding-bottom:0">
 
     <!-- wp:cover {"url":"<?php echo esc_url($lra_bg); ?>","dimRatio":85,"overlayColor":"primary","isUserOverlayColor":true,"minHeight":0,"align":"full","style":{"spacing":{"padding":{"top":"60px","bottom":"80px"}}},"textColor":"base","layout":{"type":"constrained"}} -->
-    <div class="wp-block-cover alignfull has-base-color has-text-color" style="padding-top:60px;padding-bottom:80px"><span aria-hidden="true" class="wp-block-cover__background has-primary-background-color has-background-dim-85 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="<?php echo esc_url($lra_bg); ?>" loading="lazy" decoding="async" data-object-fit="cover"/><div class="wp-block-cover__inner-container">
+    <div class="wp-block-cover alignfull has-base-color has-text-color" style="padding-top:60px;padding-bottom:80px"><img class="wp-block-cover__image-background" alt="" src="<?php echo esc_url($lra_bg); ?>" data-object-fit="cover"/><span aria-hidden="true" class="wp-block-cover__background has-primary-background-color has-background-dim-90 has-background-dim"></span><div class="wp-block-cover__inner-container">
 
         <!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"2rem","left":"20px"}}},"className":"lra-footer-cols"} -->
         <div class="wp-block-columns alignwide lra-footer-cols">
@@ -32,7 +32,7 @@ $lra_phone_icon = '<svg class="lra-icon" aria-hidden="true" width="18" height="1
             <!-- wp:column {"width":"28.8%"} -->
             <div class="wp-block-column" style="flex-basis:28.8%">
                 <!-- wp:image {"width":"170px","sizeSlug":"full","linkDestination":"none","style":{"spacing":{"margin":{"top":"0","bottom":"16px"}}}} -->
-                <figure class="wp-block-image size-full is-resized" style="margin-top:0;margin-bottom:16px"><img src="<?php echo esc_url($lra_logo); ?>" alt="<?php echo esc_attr__('LRA Services', 'lra-services-gutenberg'); ?>" width="170" height="89" loading="lazy" decoding="async" style="width:170px"/></figure>
+                <figure class="wp-block-image size-full is-resized" style="margin-top:0;margin-bottom:16px"><img src="<?php echo esc_url($lra_logo); ?>" alt="<?php echo esc_attr__('LRA Services', 'lra-services-gutenberg'); ?>" style="width:170px;height:auto"/></figure>
                 <!-- /wp:image -->
 
                 <!-- wp:paragraph {"textColor":"base","style":{"typography":{"fontSize":"18px","lineHeight":"1.5"},"spacing":{"margin":{"top":"0"}}}} -->

@@ -161,3 +161,38 @@ add_action(
     },
     2
 );
+
+/**
+ * Service slider photos: add a 2x srcset (the pattern stores the 500px file).
+ * The first slide is visible on load, so only the others are lazy-loaded.
+ */
+add_filter(
+    'render_block_core/cover',
+    static function (string $content): string {
+        if (!str_contains($content, 'lra-slide')) {
+            return $content;
+        }
+
+        $tags = new WP_HTML_Tag_Processor($content);
+
+        if (!$tags->next_tag(['tag_name' => 'img', 'class_name' => 'wp-block-cover__image-background'])) {
+            return $content;
+        }
+
+        $src = (string) $tags->get_attribute('src');
+
+        if (!str_ends_with($src, '-500.avif')) {
+            return $content;
+        }
+
+        $retina = substr($src, 0, -9) . '-1000.avif';
+        $tags->set_attribute('srcset', esc_url($src) . ' 500w, ' . esc_url($retina) . ' 1000w');
+        $tags->set_attribute('sizes', '(max-width: 540px) 100vw, 500px');
+        $tags->set_attribute('width', '500');
+        $tags->set_attribute('height', '400');
+        $tags->set_attribute('decoding', 'async');
+        $tags->set_attribute('loading', str_contains($content, 'lra-slide--first') ? 'eager' : 'lazy');
+
+        return $tags->get_updated_html();
+    }
+);

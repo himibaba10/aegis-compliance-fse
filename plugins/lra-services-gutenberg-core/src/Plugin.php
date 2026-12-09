@@ -35,6 +35,8 @@ use LraServices\Core\Settings\SiteOptionsPage;
 
 use LraServices\Core\Queries\ArchiveFilters;
 
+use LraServices\Core\Assets\Slider;
+
 
 final class Plugin
 {
@@ -83,7 +85,8 @@ final class Plugin
             new SiteOptionsPage(),
             new SiteOptionsBinding(),
             new BlockBindings(),
-            new ArchiveFilters()
+            new ArchiveFilters(),
+            new Slider()
         ];
     }
 
