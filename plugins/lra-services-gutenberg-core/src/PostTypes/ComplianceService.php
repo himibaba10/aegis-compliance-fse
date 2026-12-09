@@ -32,9 +32,9 @@ final class ComplianceService implements Registrable
                 'labels' => $this->get_labels(),
                 'public' => true,
                 'show_in_rest' => true,
-                'has_archive' => 'services',
+                'has_archive' => 'compliance-services',
                 'rewrite' => [
-                    'slug' => 'services',
+                    'slug' => 'compliance-services',
                     'with_front' => false,
                 ],
                 'menu_icon' => 'dashicons-shield-alt',

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Plain Link",
+  "slug": "plain-link",
+  "blockTypes": ["core/button"],
+  "styles": {
+    "color": {
+      "background": "transparent",
+      "text": "inherit"
+    },
+    "spacing": {
+      "padding": { "top": "0", "right": "0", "bottom": "0", "left": "0" }
+    },
+    "border": { "radius": "0" },
+    "typography": {
+      "fontWeight": "400",
+      "fontSize": "var(--wp--preset--font-size--sm)"
+    },
+    ":hover": {
+      "color": { "background": "transparent", "text": "var(--wp--preset--color--aqua)" }
+    },
+    ":focus": {
+      "color": { "background": "transparent", "text": "var(--wp--preset--color--aqua)" }
+    }
+  }
+}

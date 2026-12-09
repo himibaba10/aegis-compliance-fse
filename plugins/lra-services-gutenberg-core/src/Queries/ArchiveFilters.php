@@ -33,7 +33,7 @@ final class ArchiveFilters implements Registrable
             return;
         }
 
-        // Only apply these rules to the /services/ CPT archive.
+        // Only apply these rules to the /compliance-services/ CPT archive.
         if (!$query->is_post_type_archive(ComplianceService::POST_TYPE)) {
             return;
         }
