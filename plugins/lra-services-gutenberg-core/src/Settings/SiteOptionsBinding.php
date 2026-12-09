@@ -53,7 +53,7 @@ final class SiteOptionsBinding implements Registrable
 
         $value = match ($key) {
             'email_link' => $this->mailto(SiteOptions::get('email')),
-            'copyright'  => sprintf('© %s %s', wp_date('Y'), SiteOptions::get('copyright_name')),
+            'copyright'  => sprintf('Copyright © %s, %s', wp_date('Y'), SiteOptions::get('copyright_name')),
             'address', 'hours' => $this->multiline(SiteOptions::get($key)),
             default      => SiteOptions::get($key),
         };
